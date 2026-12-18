@@ -2,9 +2,9 @@ name: SFTP Alert Reporter
 
 on:
   schedule:
-    # Target 1:00 PM IST. GitHub cron can be 15-30 min late, so we schedule
-    # at 07:00 UTC (12:30 PM IST) to reliably land around 1:00 PM IST.
-    - cron: '0 7 * * *'
+    # Target 1:45 PM IST. GitHub cron can be 15-30 min late, so we schedule
+    # at 08:15 UTC (1:45 PM IST) to reliably land around 1:45-2:00 PM IST.
+    - cron: '15 8 * * *'
   workflow_dispatch:            # also allows manual trigger from GitHub UI
 
 jobs:
